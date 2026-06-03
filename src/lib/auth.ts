@@ -6,7 +6,7 @@ const ADMIN_USERNAME = process.env.ADMIN_USERNAME || "admin";
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "admin123";
 
 export function verifyAdminCredentials(username: string, password: string) {
-  return username === ADMIN_USERNAME && password === ADMIN_PASSWORD;
+  return username.trim().toLowerCase() === ADMIN_USERNAME.trim().toLowerCase() && password.trim() === ADMIN_PASSWORD.trim();
 }
 
 export function signAdminToken() {
