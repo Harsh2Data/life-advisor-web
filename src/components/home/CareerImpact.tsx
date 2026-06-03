@@ -33,7 +33,7 @@ const impacts = [
 
 export default function CareerImpact() {
   return (
-    <section className="py-24 bg-gradient-to-br from-slate-900 to-sky-950 text-white overflow-hidden relative">
+    <section className="py-14 sm:py-24 bg-gradient-to-br from-slate-900 to-sky-950 text-white overflow-hidden relative">
       {/* Decorative elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-0 left-1/4 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl" />
@@ -46,20 +46,20 @@ export default function CareerImpact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-10 sm:mb-16"
         >
           <span className="inline-block bg-white/10 text-sky-300 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">
             Career Impact
           </span>
-          <h2 className="text-4xl font-bold text-white mb-4">
+          <h2 className="text-2xl sm:text-4xl font-bold text-white mb-3">
             Why This Career Truly Matters
           </h2>
-          <p className="text-xl text-slate-300 max-w-2xl mx-auto">
+          <p className="text-base sm:text-xl text-slate-300 max-w-2xl mx-auto">
             Beyond income — this is a career that lets you make a difference every single day.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-8 mb-10 sm:mb-16">
           {impacts.map((item, index) => {
             const Icon = item.icon;
             return (
@@ -87,12 +87,12 @@ export default function CareerImpact() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="bg-gradient-to-r from-sky-600 to-indigo-600 rounded-3xl p-10 text-center"
+          className="bg-gradient-to-r from-sky-600 to-indigo-600 rounded-2xl sm:rounded-3xl p-7 sm:p-10 text-center"
         >
-          <h3 className="text-3xl font-bold text-white mb-3">
+          <h3 className="text-xl sm:text-3xl font-bold text-white mb-3">
             Ready to Start Your Journey?
           </h3>
-          <p className="text-sky-100 text-lg mb-8">
+          <p className="text-sky-100 text-sm sm:text-lg mb-6 sm:mb-8">
             Take our 3-minute suitability test and find out if this career is right for you.
           </p>
           <Link

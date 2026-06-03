@@ -76,22 +76,22 @@ const item = {
 
 export default function FeaturesSection() {
   return (
-    <section id="features" className="py-24 bg-white">
+    <section id="features" className="py-14 sm:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-10 sm:mb-16"
         >
           <span className="inline-block bg-sky-100 text-sky-700 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">
             Why Life Advisor?
           </span>
-          <h2 className="text-4xl font-bold text-slate-900 mb-4">
+          <h2 className="text-2xl sm:text-4xl font-bold text-slate-900 mb-3">
             Everything You Need to Thrive
           </h2>
-          <p className="text-xl text-slate-500 max-w-2xl mx-auto">
+          <p className="text-base sm:text-xl text-slate-500 max-w-2xl mx-auto">
             A career that blends purpose, freedom, and financial growth — all in one role.
           </p>
         </motion.div>

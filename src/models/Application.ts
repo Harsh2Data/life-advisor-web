@@ -5,7 +5,7 @@ export type LeadStatus = "New" | "Contacted" | "Interested" | "Scheduled" | "Joi
 export interface IApplication extends Document {
   fullName: string;
   mobile: string;
-  email?: string;
+  email: string;
   address: string;
   qualification: string;
   reason: string;
@@ -22,7 +22,7 @@ const ApplicationSchema = new Schema<IApplication>(
   {
     fullName: { type: String, required: true, trim: true },
     mobile: { type: String, required: true, trim: true },
-    email: { type: String, trim: true, lowercase: true },
+    email: { type: String, required: true, trim: true, lowercase: true },
     address: { type: String, required: true, trim: true },
     qualification: { type: String, required: true },
     reason: { type: String, required: true },

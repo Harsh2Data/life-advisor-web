@@ -49,22 +49,22 @@ const steps = [
 
 export default function HowItWorks() {
   return (
-    <section id="how-it-works" className="py-24 bg-gradient-to-br from-slate-50 to-sky-50">
+    <section id="how-it-works" className="py-14 sm:py-24 bg-gradient-to-br from-slate-50 to-sky-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-10 sm:mb-16"
         >
           <span className="inline-block bg-sky-100 text-sky-700 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">
             The Process
           </span>
-          <h2 className="text-4xl font-bold text-slate-900 mb-4">
+          <h2 className="text-2xl sm:text-4xl font-bold text-slate-900 mb-3">
             Your Path to Success — Step by Step
           </h2>
-          <p className="text-xl text-slate-500 max-w-2xl mx-auto">
+          <p className="text-base sm:text-xl text-slate-500 max-w-2xl mx-auto">
             From curious visitor to confident Life Advisor in just 5 simple steps.
           </p>
         </motion.div>

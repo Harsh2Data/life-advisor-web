@@ -18,8 +18,8 @@ const schema = z.object({
     .refine((val) => /^[6-9]\d{9}$/.test(val), "Enter a valid 10-digit Indian mobile number"),
   email: z
     .string()
-    .optional()
-    .refine((val) => !val || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val), "Invalid email"),
+    .min(1, "Email is required")
+    .refine((val) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val), "Enter a valid email address"),
   address: z.string().min(5, "Address is required"),
   qualification: z.string().min(1, "Please select your qualification"),
   reason: z.string().min(20, "Please write at least 20 characters"),
@@ -172,12 +172,12 @@ export default function ApplyPage() {
 
             {/* Application Form */}
             {step === "form" && (
-              <div className="bg-white rounded-3xl shadow-xl p-8 sm:p-10">
-                <div className="text-center mb-8">
-                  <h1 className="text-3xl font-bold text-slate-800 mb-2">
+              <div className="bg-white rounded-2xl sm:rounded-3xl shadow-xl p-5 sm:p-10">
+                <div className="text-center mb-6 sm:mb-8">
+                  <h1 className="text-xl sm:text-3xl font-bold text-slate-800 mb-2">
                     Book Your Career Guidance Session
                   </h1>
-                  <p className="text-slate-500">
+                  <p className="text-sm sm:text-base text-slate-500">
                     Fill in your details and we&apos;ll reach out within 24 hours.
                   </p>
                 </div>
@@ -228,7 +228,7 @@ export default function ApplyPage() {
                   {/* Email (optional) */}
                   <div>
                     <label className="block text-sm font-semibold text-slate-700 mb-1.5">
-                      Email ID <span className="text-slate-400 font-normal">(optional)</span>
+                      Email ID <span className="text-rose-500">*</span>
                     </label>
                     <input
                       {...register("email")}
@@ -311,7 +311,7 @@ export default function ApplyPage() {
                     disabled={isSubmitting}
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
-                    className="w-full bg-sky-600 text-white py-4 rounded-2xl font-bold text-lg hover:bg-sky-700 transition-all flex items-center justify-center gap-2 disabled:opacity-60"
+                    className="w-full bg-sky-600 text-white py-3.5 sm:py-4 rounded-xl sm:rounded-2xl font-bold text-base sm:text-lg hover:bg-sky-700 transition-all flex items-center justify-center gap-2 disabled:opacity-60"
                   >
                     {isSubmitting ? (
                       <Loader2 className="w-5 h-5 animate-spin" />
@@ -366,7 +366,7 @@ export default function ApplyPage() {
                     disabled={otp.length !== 6}
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
-                    className="w-full bg-sky-600 text-white py-4 rounded-2xl font-bold text-lg hover:bg-sky-700 transition-all flex items-center justify-center gap-2 disabled:opacity-60"
+                    className="w-full bg-sky-600 text-white py-3.5 sm:py-4 rounded-xl sm:rounded-2xl font-bold text-base sm:text-lg hover:bg-sky-700 transition-all flex items-center justify-center gap-2 disabled:opacity-60"
                   >
                     <CheckCircle2 className="w-5 h-5" /> Verify & Submit
                   </motion.button>

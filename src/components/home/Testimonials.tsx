@@ -44,27 +44,27 @@ const testimonials = [
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-24 bg-white">
+    <section id="testimonials" className="py-14 sm:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-10 sm:mb-16"
         >
           <span className="inline-block bg-emerald-100 text-emerald-700 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">
             Success Stories
           </span>
-          <h2 className="text-4xl font-bold text-slate-900 mb-4">
+          <h2 className="text-2xl sm:text-4xl font-bold text-slate-900 mb-3">
             Real People. Real Transformation.
           </h2>
-          <p className="text-xl text-slate-500 max-w-2xl mx-auto">
+          <p className="text-base sm:text-xl text-slate-500 max-w-2xl mx-auto">
             Thousands have already changed their lives — here&apos;s what they say.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-8">
           {testimonials.map((t, index) => (
             <motion.div
               key={t.name}
@@ -73,7 +73,7 @@ export default function Testimonials() {
               viewport={{ once: true }}
               transition={{ delay: index * 0.1, duration: 0.5 }}
               whileHover={{ y: -4 }}
-              className="bg-gradient-to-br from-slate-50 to-white border border-slate-100 rounded-3xl p-8 relative"
+              className="bg-gradient-to-br from-slate-50 to-white border border-slate-100 rounded-2xl sm:rounded-3xl p-5 sm:p-8 relative"
             >
               <Quote className="absolute top-6 right-6 w-10 h-10 text-sky-100 fill-sky-100" />
 
@@ -83,7 +83,7 @@ export default function Testimonials() {
                 ))}
               </div>
 
-              <p className="text-slate-700 leading-relaxed mb-6 text-lg">&ldquo;{t.quote}&rdquo;</p>
+              <p className="text-slate-700 leading-relaxed mb-5 text-sm sm:text-lg">&ldquo;{t.quote}&rdquo;</p>
 
               <div className="flex items-center gap-4">
                 <div className="w-14 h-14 bg-sky-100 rounded-full flex items-center justify-center text-3xl">

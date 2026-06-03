@@ -180,13 +180,13 @@ export default function TestPage() {
                 animate="center"
                 exit="exit"
                 transition={{ duration: 0.35, ease: "easeInOut" }}
-                className="bg-white rounded-3xl shadow-xl p-8 sm:p-10"
+                className="bg-white rounded-2xl sm:rounded-3xl shadow-xl p-5 sm:p-10"
               >
-                <div className="text-center mb-8">
-                  <div className="inline-flex items-center justify-center w-12 h-12 bg-sky-100 rounded-2xl text-sky-600 font-bold text-lg mb-4">
+                <div className="text-center mb-5 sm:mb-8">
+                  <div className="inline-flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 bg-sky-100 rounded-xl sm:rounded-2xl text-sky-600 font-bold text-base sm:text-lg mb-3 sm:mb-4">
                     {current + 1}
                   </div>
-                  <h2 className="text-2xl font-bold text-slate-800 leading-snug">
+                  <h2 className="text-lg sm:text-2xl font-bold text-slate-800 leading-snug">
                     {questions[current].question}
                   </h2>
                 </div>
@@ -198,7 +198,7 @@ export default function TestPage() {
                       whileHover={{ scale: 1.01 }}
                       whileTap={{ scale: 0.99 }}
                       onClick={() => handleAnswer(opt.score)}
-                      className={`w-full text-left p-4 rounded-2xl border-2 transition-all duration-200 flex items-center gap-3 ${
+                      className={`w-full text-left p-3 sm:p-4 rounded-xl sm:rounded-2xl border-2 transition-all duration-200 flex items-center gap-3 ${
                         selected === opt.score
                           ? "border-sky-500 bg-sky-50 text-sky-800"
                           : "border-slate-200 hover:border-sky-200 hover:bg-slate-50 text-slate-700"
@@ -240,7 +240,7 @@ export default function TestPage() {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
-                className="bg-white rounded-3xl shadow-xl p-8 sm:p-10 text-center"
+                className="bg-white rounded-2xl sm:rounded-3xl shadow-xl p-5 sm:p-10 text-center"
               >
                 <motion.div
                   initial={{ scale: 0 }}
